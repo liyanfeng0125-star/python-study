@@ -11,3 +11,4 @@ msg = client.messages.create(
 for block in msg.content:
     if block.type == "text":
         print(block.text)
+        
